@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Academia Arcana — Ciclo 2 | Desafio 6</title>
+<title>Academia Arcana — Ciclo 2 | Desafio 7</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
@@ -25,7 +25,6 @@ h3{font-size:3vh;margin:.3em 0}
 .subtitle{color:#b19cd9;font-style:italic;font-size:2.7vh;margin:.5em 0}
 .intro-cycle{display:block;margin-top:.25em}
 .prompt{background:#2a1b3d;color:#ffd700;border:2px solid #b8860b;border-radius:20px;padding:.55em .9em;margin:.6vh auto;font:bold 3.1vh/1.35 Georgia,serif;max-width:1100px}
-.challenge-image{display:block;max-width:100%;max-height:52vh;width:auto;height:auto;margin:.5vh auto;border:2px solid #b8860b;border-radius:12px;background:#fff}
 .note{font-size:2vh;margin:.2em auto}
 .card{padding:.75em;margin:.7em auto;background:rgba(75,0,130,.43);border:2px solid #b8860b;border-radius:32px 12px;line-height:1.4}
 .card p{margin:.5em 0}
@@ -35,7 +34,6 @@ h3{font-size:3vh;margin:.3em 0}
 .score{color:#ffd700;white-space:nowrap;font-weight:bold;margin-left:auto}
 .rank-position{color:#ffd700;font-weight:bold;min-width:2em}
 .rank-label{flex:1}
-.history{font-size:2.3vh;color:#b19cd9}
 .image-full{display:block;max-width:100%;max-height:74vh;width:auto;height:auto;margin:auto}
 .nav-btn{position:fixed;bottom:1.5vh;z-index:100;background:#2a1b3d;color:#e6d5b8;border:2px solid #b8860b;border-radius:25px 8px;padding:.55em .85em;font:bold 2vh Cinzel,serif;cursor:pointer}
 .prev{left:2vw}.next{right:2vw}
@@ -62,7 +60,7 @@ h3{font-size:3vh;margin:.3em 0}
 .qr-code-wrapper img{display:block;width:100%;height:100%}
 .qr-footer{font-size:1.4vh;color:#d8c2e7}
 .math-portrait{width:180px;height:180px;border-radius:50%;border:3px solid #ffd700}
-@media(max-width:650px){body{font-size:18px}.slide{padding:2vh 2vw 12vh}.panel{max-height:85vh;border-radius:25px 10px}.challenge{padding:1vh 2vw}.challenge-image{max-height:42vh}.indicators{bottom:6vh}.credit{display:none}.row{font-size:18px}h1,h2{font-size:30px}.challenge h1{font-size:27px}.prompt{font-size:19px}.nav-btn{font-size:15px}.qr-container{right:2vw;bottom:7vh;min-width:100px;padding:.4em}.qr-code-wrapper{width:65px;height:65px}.qr-label{font-size:11px}.qr-footer{font-size:10px}.podio{flex-direction:column;align-items:center}.primeiro,.segundo,.terceiro,.quarto{width:85%;min-height:0;margin:.5vh 0}}
+@media(max-width:650px){body{font-size:18px}.slide{padding:2vh 2vw 12vh}.panel{max-height:85vh;border-radius:25px 10px}.challenge{padding:1vh 2vw}.indicators{bottom:6vh}.credit{display:none}.row{font-size:18px}h1,h2{font-size:30px}.challenge h1{font-size:27px}.prompt{font-size:19px}.nav-btn{font-size:15px}.qr-container{right:2vw;bottom:7vh;min-width:100px;padding:.4em}.qr-code-wrapper{width:65px;height:65px}.qr-label{font-size:11px}.qr-footer{font-size:10px}.podio{flex-direction:column;align-items:center}.primeiro,.segundo,.terceiro,.quarto{width:85%;min-height:0;margin:.5vh 0}}
 </style>
 </head>
 <body>
@@ -74,51 +72,64 @@ h3{font-size:3vh;margin:.3em 0}
     <h1>ACADEMIA ARCANA</h1>
     <p class="subtitle">Ordem dos Mathemagos Olímpicos<span class="intro-cycle">Ciclo 2 (Setembro–Dezembro)</span></p>
     <div class="card">Desvende figuras, padrões e enigmas arcanos.<br>Onde a lógica e a magia se entrelaçam.</div>
-    <h2>DESAFIO 6</h2>
+    <h2>DESAFIO 7</h2>
     <p>Grão-Conselho dos Magos<br>Instituto Federal do Paraná<br>Torre Assis Chateaubriand</p>
   </div>
 </div>
 
 <div class="slide" id="slide1">
   <div class="panel challenge">
-    <h1>O SELO DAS TRÊS TORRES</h1>
+    <h1>O CRISTAL DAS DUAS ESCOLHAS</h1>
 
     <div style="display:flex;align-items:center;justify-content:center;gap:2vw;flex-wrap:wrap;">
-      <div class="prompt" style="flex:1 1 560px;max-width:700px;text-align:left;padding:.6em 1.1em;">
-        <div>O Selo Arcano está em apenas uma das torres: Cristal, Ébano ou Âmbar.</div>
-        <div style="height:.35em"></div>
-        <div>Entre Arion, Elara e Caelum, um é o <b>Veraz</b>, que sempre diz a verdade; um é o <b>Mentírico</b>, que sempre mente; e um é o <b>Dúvida</b>, que alterna: sua primeira afirmação é verdadeira e a segunda é falsa.</div>
-        <div style="height:.35em"></div>
-        <div>• Arion: “Eu sou o Dúvida.”<br>• Arion: “O Selo está na Torre de Cristal.”</div>
-        <div style="height:.35em"></div>
-        <div>• Elara: “Eu não sou o Dúvida.”<br>• Elara: “O Selo está na Torre de Ébano.”</div>
-        <div style="height:.35em"></div>
-        <div>• Caelum: “Arion é o Mentírico.”<br>• Caelum: “O Selo está na Torre de Âmbar.”</div>
-        <div style="height:.35em"></div>
-        <div>Em qual torre está o Selo Arcano?</div>
+      <div class="prompt" style="flex:1 1 560px;max-width:720px;text-align:left;padding:.6em 1.1em;">
+        <div>Na Torre dos Cristais, a Feiticeira Vesperina precisa preparar um <b>elixir</b> para o Grande Torneio Arcano.</div>
+        <div style="height:.4em"></div>
+        <div>Ela possui <b>9 frascos de essência</b>: <b>5 essências de Fogo</b> e <b>4 essências de Gelo</b>.</div>
+        <div style="height:.4em"></div>
+        <div>Ela pode seguir uma de duas receitas:</div>
+        <div style="height:.4em"></div>
+        <div><b>Receita do Cálice Rubro:</b> escolher <b>4 essências</b>, sendo <b>pelo menos 2 de Fogo</b>.</div>
+        <div style="height:.4em"></div>
+        <div><b>Receita do Cálice Azul:</b> escolher <b>4 essências</b>, sendo <b>exatamente 2 de Gelo</b>.</div>
+        <div style="height:.4em"></div>
+        <div>A ordem em que as essências são misturadas <b>não importa</b>.</div>
+        <div style="height:.4em"></div>
+        <div><b>Qual receita permite formar mais elixires diferentes?</b></div>
       </div>
 
       <svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg"
            style="flex:0 1 340px;max-width:340px;max-height:46vh;width:auto;height:auto;border:2px solid #b8860b;border-radius:12px;background:#fff;">
         <rect width="360" height="420" fill="#fff"/>
 
-        <rect x="30" y="170" width="90" height="180" fill="#bfe3ff" stroke="#2a1b3d" stroke-width="4"/>
-        <rect x="135" y="170" width="90" height="180" fill="#3b2a55" stroke="#8a2be2" stroke-width="4"/>
-        <rect x="240" y="170" width="90" height="180" fill="#f2d9a0" stroke="#2a1b3d" stroke-width="4"/>
+        <!-- Cálice -->
+        <path d="M110 90 L250 90 L230 230 L130 230 Z" fill="#bfe3ff" stroke="#2a1b3d" stroke-width="4"/>
+        <rect x="125" y="230" width="110" height="30" fill="#2a1b3d"/>
+        <rect x="140" y="260" width="80" height="80" fill="#8a2be2" stroke="#2a1b3d" stroke-width="4"/>
+        <text x="180" y="310" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">ELIXIR</text>
 
-        <polygon points="30,170 75,120 120,170" fill="#4aa3df" stroke="#2a1b3d" stroke-width="4"/>
-        <polygon points="135,170 180,120 225,170" fill="#8a2be2" stroke="#2a1b3d" stroke-width="4"/>
-        <polygon points="240,170 285,120 330,170" fill="#c98a2b" stroke="#2a1b3d" stroke-width="4"/>
+        <!-- 5 essências de Fogo: lado esquerdo -->
+        <circle cx="60" cy="110" r="16" fill="#c0392b"/>
+        <circle cx="60" cy="150" r="16" fill="#c0392b"/>
+        <circle cx="60" cy="190" r="16" fill="#c0392b"/>
+        <circle cx="60" cy="230" r="16" fill="#c0392b"/>
+        <circle cx="60" cy="270" r="16" fill="#c0392b"/>
 
-        <text x="75" y="260" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#2a1b3d" text-anchor="middle" transform="rotate(90 75 260)">CRISTAL</text>
-        <text x="180" y="260" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#e6d5b8" text-anchor="middle" transform="rotate(90 180 260)">ÉBANO</text>
-        <text x="285" y="260" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#2a1b3d" text-anchor="middle" transform="rotate(90 285 260)">ÂMBAR</text>
+        <text x="60" y="80" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">5 FOGO</text>
+
+        <!-- 4 essências de Gelo: lado direito -->
+        <circle cx="300" cy="130" r="16" fill="#2980b9"/>
+        <circle cx="300" cy="170" r="16" fill="#2980b9"/>
+        <circle cx="300" cy="210" r="16" fill="#2980b9"/>
+        <circle cx="300" cy="250" r="16" fill="#2980b9"/>
+
+        <text x="300" y="100" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#2980b9" text-anchor="middle">4 GELO</text>
       </svg>
     </div>
 
-    <p class="note">Justifique sua resposta. Prazo: Lua Cheia • 01/12.</p>
+    <p class="note">Justifique sua resposta. Prazo: Lua Cheia • 08/12.</p>
   </div>
-  <a class="qr-container" href="https://forms.gle/LF1gh9ACordJDgeEA" target="_blank" aria-label="Abrir formulário do desafio">
+  <a class="qr-container" href="https://forms.gle/pAHzYaqNQrWRWy9Y6" target="_blank" aria-label="Abrir formulário do desafio">
     <span class="qr-label">ENVIAR RESPOSTA</span>
     <span class="qr-code-wrapper"><img src="frame17.png" alt="QR code para acessar o Google Forms"></span>
     <span class="qr-footer">Aponte a câmera ou clique</span>
@@ -140,32 +151,32 @@ h3{font-size:3vh;margin:.3em 0}
 <div class="slide" id="slide3">
   <div class="panel">
     <h2>RANKING DO CICLO 2</h2>
-    <p class="subtitle">Pontuação conhecida após o Desafio 5</p>
+    <p class="subtitle">Pontuação conhecida após o Desafio 6</p>
     <div class="list">
       <div class="row"><span>1º • Eduardo Ambrosio <small>(EIN2024)</small></span><span class="score">9 pts</span></div>
       <div class="row"><span>2º • Gabriel Izidoro <small>(IIW2026B)</small></span><span class="score">8 pts</span></div>
-      <div class="row"><span>3º • Maria Luiza <small>(MEC2026)</small></span><span class="score">6 pts</span></div>
-      <div class="row"><span>4º • Bernardo Defendi <small>(MEC2026)</small></span><span class="score">5 pts</span></div>
-      <div class="row"><span>5º • Francisco Scorsato <small>(Externo)</small></span><span class="score">4 pts</span></div>
+      <div class="row"><span>3º • Francisco Scorsato <small>(Externo)</small></span><span class="score">8 pts</span></div>
+      <div class="row"><span>4º • Maria Luiza <small>(MEC2026)</small></span><span class="score">7 pts</span></div>
+      <div class="row"><span>5º • Bernardo Defendi <small>(MEC2026)</small></span><span class="score">6 pts</span></div>
       <div class="row"><span>6º • Érika Machado <small>(Externo)</small></span><span class="score">3 pts</span></div>
-      <div class="row"><span>7º • Davi Volpe <small>(MEC2026)</small></span><span class="score">1 pt</span></div>
+      <div class="row"><span>7º • Davi Volpe <small>(MEC2026)</small></span><span class="score">2 pts</span></div>
     </div>
   </div>
 </div>
 
 <div class="slide" id="slide4">
   <div class="panel">
-    <h2>PÓDIO DO DESAFIO 5</h2>
+    <h2>PÓDIO DO DESAFIO 6</h2>
     <p class="subtitle">Ciclo 2 • Resultado informado</p>
 
     <div class="podio">
       <div class="podio-place segundo">
         <div class="mago-img" style="background-image:url('https://plus.unsplash.com/premium_photo-1664442593104-75e5d455324f?q=80&w=2069&auto=format&fit=crop')"></div>
         <div class="position">2º LUGAR</div>
-        <div class="rank-badge">EXTERNO</div>
-        <div class="name">Érika Machado</div>
+        <div class="rank-badge">MEC2026</div>
+        <div class="name">Maria Luiza</div>
         <div class="points">+3 pts</div>
-        <div class="points-small">Desafio 5 • Ciclo 2</div>
+        <div class="points-small">Desafio 6 • Ciclo 2</div>
       </div>
 
       <div class="podio-place primeiro">
@@ -174,7 +185,7 @@ h3{font-size:3vh;margin:.3em 0}
         <div class="rank-badge">EXTERNO</div>
         <div class="name">Francisco Scorsato</div>
         <div class="points">+4 pts</div>
-        <div class="points-small">Desafio 5 • Ciclo 2</div>
+        <div class="points-small">Desafio 6 • Ciclo 2</div>
       </div>
 
       <div class="podio-place terceiro">
@@ -183,7 +194,7 @@ h3{font-size:3vh;margin:.3em 0}
         <div class="rank-badge">MEC2026</div>
         <div class="name">Bernardo Defendi</div>
         <div class="points">+2 pts</div>
-        <div class="points-small">Desafio 5 • Ciclo 2</div>
+        <div class="points-small">Desafio 6 • Ciclo 2</div>
       </div>
 
       <div class="podio-place quarto">
@@ -192,7 +203,7 @@ h3{font-size:3vh;margin:.3em 0}
         <div class="rank-badge">MEC2026</div>
         <div class="name">Davi Volpe</div>
         <div class="points">+1 pt</div>
-        <div class="points-small">Desafio 5 • Ciclo 2</div>
+        <div class="points-small">Desafio 6 • Ciclo 2</div>
       </div>
     </div>
   </div>
@@ -201,14 +212,14 @@ h3{font-size:3vh;margin:.3em 0}
 <div class="slide" id="slide5">
   <div class="panel">
     <h2>RANKING GERAL DAS TURMAS</h2>
-    <p class="subtitle">Pontuação acumulada • Ciclos 1 e 2 • após o Desafio 5</p>
+    <p class="subtitle">Pontuação acumulada • Ciclos 1 e 2 • após o Desafio 6</p>
     <div class="list">
       <div class="row"><span class="rank-position">1º</span><span class="rank-label">EIN2024</span><span class="score">46 pts</span></div>
-      <div class="row"><span class="rank-position">2º</span><span class="rank-label">MEC2026</span><span class="score">32 pts</span></div>
+      <div class="row"><span class="rank-position">2º</span><span class="rank-label">MEC2026</span><span class="score">38 pts</span></div>
       <div class="row"><span class="rank-position">3º</span><span class="rank-label">EIN2023</span><span class="score">14 pts</span></div>
       <div class="row"><span class="rank-position">4º</span><span class="rank-label">IIW2024A</span><span class="score">11 pts</span></div>
-      <div class="row"><span class="rank-position">5º</span><span class="rank-label">IIW2026B</span><span class="score">8 pts</span></div>
-      <div class="row"><span class="rank-position">6º</span><span class="rank-label">Externo</span><span class="score">7 pts</span></div>
+      <div class="row"><span class="rank-position">5º</span><span class="rank-label">Externo</span><span class="score">11 pts</span></div>
+      <div class="row"><span class="rank-position">6º</span><span class="rank-label">IIW2026B</span><span class="score">8 pts</span></div>
       <div class="row"><span class="rank-position">7º</span><span class="rank-label">IIW2026A</span><span class="score">4 pts</span></div>
     </div>
   </div>
